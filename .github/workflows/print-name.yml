@@ -1,0 +1,12 @@
+name: print-name
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  print:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Hello from print-name workflow"
